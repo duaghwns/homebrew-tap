@@ -1,6 +1,6 @@
 cask "hancut" do
-  version "0.1.20"
-  sha256 "45492cd91f6ff77dd944723759279c26bdc242b100b3a209f222f2e060b6158d"
+  version "0.1.21"
+  sha256 "e8f4e6cec5a7754d29bb19735b9f1910ac8919b1efe681e259cf16ea4da52293"
 
   url "https://github.com/duaghwns/hancut-releases/releases/download/v#{version}/Hancut-macos-arm64.zip"
   name "Hancut"
